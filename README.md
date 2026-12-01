@@ -1,12 +1,10 @@
-# Student template
+# Software Testing Assignment Stella Tuomaala and Mikael Andersson
 
 ## Purpose of this repository
 
-This is a project template for students participating in Software Testing course
-at Tampere University.
+This repository contains an utility library for a e-commerce store
+with unit tests for 10 selected utility library functions
 
-The repository only contains the source code that is under testing, `package.json` skeleton
-and LICENSE file.
 
 Source code folder contains a separate license file that must **NOT** be removed under any circumstances!
 Removing this license file directly violates terms and conditions of the software under testing.
