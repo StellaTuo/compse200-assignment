@@ -9,8 +9,8 @@ const exampleItems = [
     { item: "strawberries", category: "berry", price: 3 }
 ]
 
-describe('Phase 1: filterTest', () => {
-    describe('positive tests', () => {
+describe('filterTest', () => {
+    describe('Phase 1: positive tests', () => {
         it('should filter shop items based on item name', () => {
             
             const expectedItems = [
