@@ -21,6 +21,7 @@ jobs:
       - name: Run unit tests with coverage
         run: npm run coverage
       - name: Upload coverage report to Coveralls
+        if: ${{ !cancelled() && hashFiles('coverage/lcov.info') != '' }}
         uses: coverallsapp/github-action@v2
         with:
           github-token: ${{ secrets.GITHUB_TOKEN }}
