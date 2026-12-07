@@ -16,18 +16,7 @@
     "mocha": "^12.0.3"
   },
   "c8": {
-    "include": [
-      "src/chunk.js",
-      "src/filter.js",
-      "src/add.js",
-      "src/toString.js",
-      "src/capiltalize.js",
-      "src/ceil.js",
-      "src/toNumber.js",
-      "src/words.js",
-      "src/every.js",
-      "src/defaultTo.js"
-    ],
+    "include": ["src/**/*.js"],
     "exclude": ["**/.internal/**"],
     "reporter": ["text", "html", "lcov"],
     "all": true

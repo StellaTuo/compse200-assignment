@@ -28,13 +28,32 @@ describe('wordsTest', () => {
         it('should split camelCase and alphanumeric boundaries into separate tokens', () => {
             expect(words('camelCase2Test')).to.deep.equal(['camel', 'Case', '2', 'Test'])
         });
+        it('should split a string with different separators', () => {
+            expect(words('fred,barney%pebbles')).to.deep.equal(['fred', 'barney', 'pebbles'])
+        })
+        it('should split a string with multiple consecutive separators', () => {
+            expect(words('fred,,,barney%%%pebbles')).to.deep.equal(['fred', 'barney', 'pebbles'])
+        }) 
+        it('should return an array with single word', () => {
+            expect(words('fred')).to.deep.equal(['fred'])
+        })
+        it('should split a string with numbers', () => {
+            expect(words('111 222 333')).to.deep.equal(['111', '222', '333'])
+        })
     });
     
 
 
     describe('negative tests', () => {
-        it('Should throw a typeError when called with undefined string', () => {
-            expect(() => words()).to.throw(TypeError)
-        });
+        it('should return an empty array when no input is provided', () => {
+            expect(words()).to.deep.equal([])
+        })
+        it('should return an empty array when the input is undefined', () => {
+            expect(words(undefined)).to.deep.equal([])
+        })
+        it('should return an empty array when the string includes only separators', () => {
+            expect(words('#,%!')).to.deep.equal([])
+        })
+
     });
 });
